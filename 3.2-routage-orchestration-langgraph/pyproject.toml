@@ -1,0 +1,45 @@
+[project]
+name = "orchestrateur-langgraph"
+version = "0.1.0"
+description = "Orchestration multi-agents avec LangGraph : Routeur -> Agent RH (RAG) / Agent IT (Ticket)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=0.2",
+    "langchain-openai>=0.1",
+    "langchain-community>=0.2",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    "loguru>=0.7",
+    "aiosqlite>=0.19",
+    "langgraph-checkpoint-sqlite>=3.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2",
+    "pytest-asyncio>=0.23",
+    "ruff>=0.4",
+    "mypy>=1.10",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["orchestrateur_langgraph*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+asyncio_default_fixture_loop_scope = "function"
+filterwarnings = [
+    "ignore::DeprecationWarning:langsmith",
+    "ignore::pytest.PytestUnhandledThreadExceptionWarning:aiosqlite",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
