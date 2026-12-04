@@ -1,0 +1,31 @@
+[project]
+name = "agent-it-ticketing"
+version = "0.1.0"
+description = "Agent IT conversationnel avec machine à états LangGraph, HITL et persistance SQLite"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=0.2",
+    "langchain-openai>=0.1",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    "loguru>=0.7",
+    "aiosqlite>=0.19",
+    "langgraph-checkpoint-sqlite>=3.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2",
+    "pytest-asyncio>=0.23",
+    "ruff>=0.4",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+filterwarnings = [
+    "default",
+    'ignore::DeprecationWarning:langsmith._internal._beta_decorator',
+]
