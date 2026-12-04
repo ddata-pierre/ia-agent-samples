@@ -1,4 +1,4 @@
-# 06-routage-orchestration-langgraph - Orchestration Multi-Agents avec LangGraph
+# 3.2-routage-orchestration-langgraph - Orchestration Multi-Agents avec LangGraph
 
 > **⚠️ DISCLAIMER** : Ce tutoriel est **pédagogique** — il vise à comprendre le fonctionnement d'un graphe d'états LangGraph avec routage vers des agents spécialisés (RH local, IT local). Ce n'est **PAS** un exemple prêt pour la production.
 >

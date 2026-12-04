@@ -1,4 +1,4 @@
-# 01-execution-locale-slm-cpu - SLM en conteneur (Podman + Ollama)
+# 1.1-execution-locale-slm-cpu - SLM en conteneur (Podman + Ollama)
 
 > **Objectif** : faire tourner des SLM (Qwen2.5-3B, Llama-3.2-3B, Phi-3.5) quantifiés 4-bit en conteneur, comprendre l'API REST, benchmarker sur CPU pur.
 > **Durée** : ~15 min.

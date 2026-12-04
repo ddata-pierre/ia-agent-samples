@@ -1,4 +1,4 @@
-# 03-traitement-donnees-vector-db - RAG local : ingestion données, chunking sémantique, DuckDB/Qdrant embarqué
+# 2.1-traitement-donnees-vector-db - RAG local : ingestion données, chunking sémantique, DuckDB/Qdrant embarqué
 
 > **Objectif** : construire un pipeline RAG complet local pour documents — ingestion PDF/Word, nettoyage, chunking sémantique, embeddings CPU, vector DB embarquée, recherche hybride.
 > **Durée** : ~25 min.

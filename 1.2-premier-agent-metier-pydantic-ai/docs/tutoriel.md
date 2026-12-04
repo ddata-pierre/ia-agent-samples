@@ -1,4 +1,4 @@
-# 02-premier-agent-metier-pydantic-ai - Agent typé avec Pydantic AI
+# 1.2-premier-agent-metier-pydantic-ai - Agent typé avec Pydantic AI
 
 > **Objectif** : créer un agent métier (classifieur tickets IT) avec entrées/sorties Pydantic validées, retry automatique, logging structuré.
 > **Durée** : ~20 min.

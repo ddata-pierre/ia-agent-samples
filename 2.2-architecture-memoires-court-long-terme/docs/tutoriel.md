@@ -1,4 +1,4 @@
-# 04-architecture-memoires-court-long-terme - Mémoires Agent : Court terme + Long terme
+# 2.2-architecture-memoires-court-long-terme - Mémoires Agent : Court terme + Long terme
 
 > **⚠️ DISCLAIMER** : Ce tutoriel est **pédagogique** — il vise à comprendre le fonctionnement des mémoires **hot (court terme)** et **cold (long terme)** d'un agent IA. Ce n'est **PAS** un exemple prêt pour la production.
 >

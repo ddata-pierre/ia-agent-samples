@@ -1,4 +1,4 @@
-# 05-passerelle-hybride-openrouter - Passerelle Hybride : OpenRouter + Ollama Local
+# 3.1-passerelle-hybride-openrouter - Passerelle Hybride : OpenRouter + Ollama Local
 
 > **⚠️ DISCLAIMER** : Ce tutoriel est **pédagogique** — il vise à comprendre le fonctionnement d'une **passerelle hybride** qui route les requêtes vers un SLM local (Ollama) pour les données sensibles et vers OpenRouter (modèles gratuits) pour le reste. Ce n'est **PAS** un exemple prêt pour la production.
 >

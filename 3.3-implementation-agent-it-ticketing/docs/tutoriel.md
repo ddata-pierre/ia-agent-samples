@@ -1,4 +1,4 @@
-# 07-implementation-agent-it-ticketing - Agent IT complet : Collecte conversationnelle, HITL & Ticketing SQLite
+# 3.3-implementation-agent-it-ticketing - Agent IT complet : Collecte conversationnelle, HITL & Ticketing SQLite
 
 > **⚠️ DISCLAIMER** : Ce tutoriel est **pédagogique** — il vise à implémenter un agent métier conversationnel complet avec machine à états, collecte de champs obligatoires, validation *Human-in-the-Loop* (HITL) et persistance SQLite. Ce n'est **PAS** un système ITSM prêt pour la production.
 >
