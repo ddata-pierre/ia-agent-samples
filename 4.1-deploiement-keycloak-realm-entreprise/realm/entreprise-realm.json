@@ -1,0 +1,75 @@
+{
+  "realm": "entreprise",
+  "enabled": true,
+  "roles": {
+    "realm": [
+      { "name": "EMPLOYEE" },
+      { "name": "RH_MEMBER" },
+      { "name": "IT_SUPPORT" },
+      { "name": "MANAGER" }
+    ]
+  },
+  "groups": [
+    { "path": "/RH" },
+    { "path": "/IT" },
+    { "path": "/Direction" },
+    { "path": "/Marketing" },
+    { "path": "/Finance" }
+  ],
+  "clients": [
+    {
+      "clientId": "agent-orchestrateur",
+      "publicClient": false,
+      "serviceAccountsEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "clientAuthenticatorType": "client-secret",
+      "secret": "orchestrateur-secret-change-in-prod",
+      "protocolMappers": [
+        { "name": "roles mapper" },
+        { "name": "groups mapper" },
+        { "name": "username mapper" },
+        { "name": "email mapper" },
+        { "name": "service mapper" },
+        { "name": "batiment mapper" },
+        { "name": "manager mapper" }
+      ]
+    },
+    {
+      "clientId": "streamlit-ui",
+      "publicClient": true,
+      "standardFlowEnabled": true
+    },
+    {
+      "clientId": "api-gateway",
+      "publicClient": false,
+      "serviceAccountsEnabled": true
+    }
+  ],
+  "users": [
+    {
+      "username": "alice",
+      "realmRoles": [ "RH_MEMBER" ],
+      "groups": [ "/RH" ],
+      "attributes": {
+        "service": [ "Ressources Humaines" ],
+        "batiment": [ "Bâtiment A" ],
+        "manager_id": [ "diana" ]
+      }
+    },
+    {
+      "username": "bob",
+      "realmRoles": [ "IT_SUPPORT" ],
+      "groups": [ "/IT" ]
+    },
+    {
+      "username": "charlie",
+      "realmRoles": [],
+      "groups": []
+    },
+    {
+      "username": "diana",
+      "realmRoles": [ "MANAGER" ],
+      "groups": [ "/Direction" ]
+    }
+  ]
+}
